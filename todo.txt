@@ -1,0 +1,5 @@
+# [SCROLL] fix shadow from top section
+# [SCROLL] off scroll when use sidebar
+# [SLIDER] add progress bar to slider
+# 
+
